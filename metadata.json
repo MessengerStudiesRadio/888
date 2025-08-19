@@ -1,0 +1,5 @@
+{
+  "name": "MSR Music",
+  "description": "MSR Music: A sleek MP3 player built with React and Tailwind CSS. Browse a custom music catalog, create your personal playlists, and enjoy seamless audio playback with modern controls.",
+  "requestFramePermissions": []
+}
